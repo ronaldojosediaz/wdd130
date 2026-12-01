@@ -87,7 +87,7 @@ header nav a:hover {
   height: auto;
 }
 
-h1 {
+.hero h1 {
   position: absolute;
   top: 20px;
   width: 100%;
@@ -192,4 +192,134 @@ footer {
 .socialmedia img {
   width: 32px;
   height: 32px;
+}
+
+
+.company-info {
+  text-align: center;
+  margin: 16px;
+}
+
+.company-info address {
+  margin-top: 8px;
+  font-style: normal;
+  font-weight: bold;
+  line-height: 1.5;
+}
+
+.company-info a {
+  color: var(--accent1-color);
+}
+
+.contact-main {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin: 16px;
+}
+
+.contact-main iframe {
+  width: 100%;
+  height: 100%;
+  min-height: 320px;
+  border: 1px solid #ccc;
+}
+
+.contact-main form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 90px 1fr;
+  gap: 8px;
+  align-items: center;
+}
+
+.form-row input[type="text"],
+.form-row input[type="email"],
+.form-message textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid var(--accent1-color);
+  border-radius: 4px;
+  font-family: var(--body-font);
+  font-size: 0.9rem;
+}
+
+fieldset {
+  border: none;
+  overflow: hidden;
+}
+
+legend {
+  float: left;
+  width: 90px;
+}
+
+.radio-options {
+  margin-left: 98px;
+}
+
+.radio-options input {
+  margin-right: 8px;
+}
+
+.form-message label {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.form-message textarea {
+  resize: vertical;
+}
+
+.form-newsletter input {
+  margin-right: 8px;
+}
+
+button[type="submit"] {
+  padding: 10px 24px;
+  background-color: var(--primary-color);
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button[type="submit"]:hover,
+button[type="submit"]:focus {
+  background-color: var(--accent1-color);
+}
+
+.team h2 {
+  margin-bottom: 16px;
+}
+
+.team-gallery {
+  display: flex;
+  justify-content: space-around;
+  gap: 16px;
+}
+
+.team-gallery figure {
+  width: 160px;
+}
+
+.team-gallery img {
+  display: block;
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.team-gallery figcaption {
+  margin-top: 6px;
+  font-size: 0.9rem;
+  text-align: center;
 }
